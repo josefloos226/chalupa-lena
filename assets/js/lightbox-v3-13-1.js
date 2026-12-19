@@ -13,6 +13,7 @@ let group=[],index=0,trigger,oldOverflow;
 function show(i){index=(i+group.length)%group.length;const source=group[index];photo.src=source.src;photo.alt=source.alt;caption.textContent=source.alt+' · '+(index+1)+' / '+group.length;}
 function open(g,i,img){group=g;trigger=img;prev.hidden=next.hidden=g.length<2;show(i);oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';dialog.showModal();close.focus();}
 groups.forEach(g=>g.forEach((img,i)=>{img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-haspopup','dialog');img.setAttribute('aria-label',words[0]+': '+img.alt);img.classList.add('lena-photo-trigger');img.addEventListener('click',()=>open(g,i,img));img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(g,i,img);}});}));
+document.querySelectorAll('.room-preview').forEach(button=>button.addEventListener('click',()=>button.closest('.room').querySelector('img').click()));
 close.onclick=()=>dialog.close();prev.onclick=()=>show(index-1);next.onclick=()=>show(index+1);
 dialog.addEventListener('close',()=>{document.body.style.overflow=oldOverflow;trigger?.focus({preventScroll:true});});
 dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});

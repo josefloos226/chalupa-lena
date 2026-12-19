@@ -1,0 +1,1 @@
+V3.14.0 – tematické pokoje. CZ/EN/DE/PL. Nové autentické fotografie, názvy, popisy. Tlačítko zvětšuje fotografii ve stávající galerii; samostatné stránky pokojů budou v další etapě. Kapacity jednotlivých pokojů zatím nejsou uvedeny (nepotvrzené).

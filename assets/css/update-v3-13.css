@@ -36,3 +36,10 @@
  .okoli-v210 .story > .season-overview,
  .okoli-v210 .story > .season-section--yearround{width:calc(100% - 44px) !important}
 }
+
+/* V3.14.0 – thematic bedrooms */
+#pokoje .room-description{font-size:14px;line-height:1.55;color:var(--muted);margin:0 0 8px}
+#pokoje .room-preview{font:inherit;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#80683f;background:none;border:0;padding:8px 0;cursor:pointer;text-align:left}
+#pokoje .room-preview:focus-visible{outline:2px solid #80683f;outline-offset:3px}
+#pokoje .room img{object-position:center;aspect-ratio:1/1;min-height:0;height:auto;width:100%;object-fit:cover}
+@media(max-width:600px){#pokoje .roomGrid{grid-template-columns:1fr}#pokoje .room img{aspect-ratio:4/3}}
