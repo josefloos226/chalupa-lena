@@ -44,7 +44,7 @@
 #pokoje .room img{object-position:center;aspect-ratio:1/1;min-height:0;height:auto;width:100%;object-fit:cover}
 @media(max-width:600px){#pokoje .roomGrid{grid-template-columns:1fr}#pokoje .room img{aspect-ratio:4/3}}
 
-/* V3.14.7 — editorial gallery, priority living spaces */
+/* V3.14.8 — editorial gallery, priority living spaces */
 .gallery .galleryEditorialV3145{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:stretch}
 .galleryEditorialV3145 .gallery-tile{position:relative;margin:0;min-width:0;overflow:hidden;background:#eeeae2;grid-column:span 4;aspect-ratio:3/2}
 .galleryEditorialV3145 .gallery-hero{grid-column:span 6;aspect-ratio:4/3}
@@ -61,3 +61,12 @@
 }
 
 @media(min-width:701px){.galleryEditorialV3145 .gallery-tile:nth-child(9),.galleryEditorialV3145 .gallery-tile:nth-child(10){grid-column:span 6;aspect-ratio: 2/1}}
+
+/* V3.14.8 — mobile gallery: explicit tile heights, no absolute image dependency */
+@media(max-width:700px){
+.gallery .galleryEditorialV3145{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:auto;gap:8px;}
+.gallery .galleryEditorialV3145 .gallery-tile{display:block!important;position:relative;min-height:0;height:29vw;aspect-ratio:auto;visibility:visible;opacity:1;}
+.gallery .galleryEditorialV3145 .gallery-hero{height:65vw;grid-column:span 6;}
+.gallery .galleryEditorialV3145 .gallery-small{height:19vw;grid-column:span 2;}
+.gallery .galleryEditorialV3145 .gallery-tile img{position:static!important;display:block!important;width:100%;height:100%;object-fit:cover;visibility:visible;opacity:1;}
+}
