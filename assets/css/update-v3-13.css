@@ -44,7 +44,7 @@
 #pokoje .room img{object-position:center;aspect-ratio:1/1;min-height:0;height:auto;width:100%;object-fit:cover}
 @media(max-width:600px){#pokoje .roomGrid{grid-template-columns:1fr}#pokoje .room img{aspect-ratio:4/3}}
 
-/* V3.14.6 — editorial gallery, priority living spaces */
+/* V3.14.7 — editorial gallery, priority living spaces */
 .gallery .galleryEditorialV3145{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:stretch}
 .galleryEditorialV3145 .gallery-tile{position:relative;margin:0;min-width:0;overflow:hidden;background:#eeeae2;grid-column:span 4;aspect-ratio:3/2}
 .galleryEditorialV3145 .gallery-hero{grid-column:span 6;aspect-ratio:4/3}
