@@ -43,3 +43,21 @@
 #pokoje .room-preview:focus-visible{outline:2px solid #80683f;outline-offset:3px}
 #pokoje .room img{object-position:center;aspect-ratio:1/1;min-height:0;height:auto;width:100%;object-fit:cover}
 @media(max-width:600px){#pokoje .roomGrid{grid-template-columns:1fr}#pokoje .room img{aspect-ratio:4/3}}
+
+/* V3.14.6 — editorial gallery, priority living spaces */
+.gallery .galleryEditorialV3145{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:stretch}
+.galleryEditorialV3145 .gallery-tile{position:relative;margin:0;min-width:0;overflow:hidden;background:#eeeae2;grid-column:span 4;aspect-ratio:3/2}
+.galleryEditorialV3145 .gallery-hero{grid-column:span 6;aspect-ratio:4/3}
+.galleryEditorialV3145 .gallery-detail{grid-column:span 4}
+.galleryEditorialV3145 .gallery-small{grid-column:span 2;aspect-ratio:4/3}
+.galleryEditorialV3145 .gallery-tile:nth-child(11){grid-column:span 6;aspect-ratio: 3/1}
+.galleryEditorialV3145 .gallery-tile img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+@media(max-width:700px){
+.gallery .galleryEditorialV3145{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.galleryEditorialV3145 .gallery-hero{grid-column:span 6}
+.galleryEditorialV3145 .gallery-medium,.galleryEditorialV3145 .gallery-detail{grid-column:span 3}
+.galleryEditorialV3145 .gallery-tile:nth-child(11){grid-column:span 3;aspect-ratio:3/2}
+.galleryEditorialV3145 .gallery-small{grid-column:span 2;aspect-ratio:4/3}
+}
+
+@media(min-width:701px){.galleryEditorialV3145 .gallery-tile:nth-child(9),.galleryEditorialV3145 .gallery-tile:nth-child(10){grid-column:span 6;aspect-ratio: 2/1}}
