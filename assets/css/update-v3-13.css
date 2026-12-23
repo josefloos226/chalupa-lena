@@ -44,7 +44,7 @@
 #pokoje .room img{object-position:center;aspect-ratio:1/1;min-height:0;height:auto;width:100%;object-fit:cover}
 @media(max-width:600px){#pokoje .roomGrid{grid-template-columns:1fr}#pokoje .room img{aspect-ratio:4/3}}
 
-/* V3.14.11 — editorial gallery, priority living spaces */
+/* V3.14.12 — editorial gallery, priority living spaces */
 .gallery .galleryEditorialV3145{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:stretch}
 .galleryEditorialV3145 .gallery-tile{position:relative;margin:0;min-width:0;overflow:hidden;background:#eeeae2;grid-column:span 4;aspect-ratio:3/2}
 .galleryEditorialV3145 .gallery-hero{grid-column:span 6;aspect-ratio:4/3}
@@ -62,7 +62,7 @@
 
 @media(min-width:701px){.galleryEditorialV3145 .gallery-tile:nth-child(9),.galleryEditorialV3145 .gallery-tile:nth-child(10){grid-column:span 6;aspect-ratio: 2/1}}
 
-/* V3.14.11 — mobile gallery: explicit tile heights, no absolute image dependency */
+/* V3.14.12 — mobile gallery: explicit tile heights, no absolute image dependency */
 @media(max-width:700px){
 .gallery .galleryEditorialV3145{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:auto;gap:8px;}
 .gallery .galleryEditorialV3145 .gallery-tile{display:block!important;position:relative;min-height:0;height:29vw;aspect-ratio:auto;visibility:visible;opacity:1;}
@@ -78,7 +78,7 @@
 .gallery .galleryEditorialV3145 .gallery-tile:nth-child(14){grid-column:5 / span 2;}
 }
 
-/* V3.14.11 — fixed gallery tracks and equal sanitary thumbnails */
+/* V3.14.12 — fixed gallery tracks and equal sanitary thumbnails */
 .gallery .galleryEditorialV3145{width:100%;min-width:0;box-sizing:border-box;grid-auto-flow:row;}
 .gallery .galleryEditorialV3145 .gallery-tile{width:100%;max-width:100%;box-sizing:border-box;min-width:0;}
 .gallery .galleryEditorialV3145 .gallery-small{aspect-ratio:auto;min-height:0;}
@@ -90,7 +90,7 @@
 .gallery .galleryEditorialV3145 .gallery-tile:nth-child(14){grid-column:11 / 13;grid-row:5;}
 }
 
-/* V3.14.11 — Christmas gallery */
+/* V3.14.12 — Christmas gallery */
 #galerie .lena-christmas{margin-top:42px;width:100%;box-sizing:border-box}
 #galerie .lena-christmas h3{font-size:clamp(25px,3vw,42px);font-weight:400;margin:0 0 18px}
 #galerie .lena-christmas-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;align-items:stretch}
@@ -100,3 +100,23 @@
 @media(max-width:700px){#galerie .lena-christmas{margin-top:30px}#galerie .lena-christmas h3{padding:0 6vw}#galerie .lena-christmas-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#galerie .lena-christmas-grid .christmas-obyvak{grid-column:1/-1;aspect-ratio:4/3}#galerie .lena-christmas-grid figure{aspect-ratio:3/4}}
 
 @media(min-width:701px){#galerie .lena-christmas-grid{grid-template-columns:2fr 1.15fr 1fr;grid-template-rows:auto}#galerie .lena-christmas-grid figure{aspect-ratio:auto}#galerie .lena-christmas-grid .christmas-obyvak{aspect-ratio:4/3}#galerie .lena-christmas-grid .christmas-jidelna img{object-position:65% center}}
+
+/* V3.14.12 – balanced gallery */
+#galerie .galleryEditorialV3145 .gallery-small img{object-fit:cover;background:none}
+#galerie .lena-christmas-grid{grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,2fr);gap:12px;align-items:stretch}
+#galerie .lena-christmas-grid figure,#galerie .lena-christmas-grid .christmas-obyvak{aspect-ratio:auto;height:auto;min-width:0}
+#galerie .lena-christmas-grid .christmas-obyvak{aspect-ratio:4/3}
+#galerie .lena-christmas-grid .christmas-jidelna img{object-position:center}
+#galerie .lena-christmas h3{font-size:clamp(23px,2vw,32px);margin-bottom:14px}
+@media(max-width:700px){
+#galerie .lena-christmas-grid{grid-template-columns:minmax(0,1fr);gap:8px}
+#galerie .lena-christmas-grid figure,#galerie .lena-christmas-grid .christmas-obyvak{grid-column:1;aspect-ratio:4/3}
+#galerie .lena-christmas-grid .christmas-stromek{width:65%;justify-self:center;aspect-ratio:3/4}
+#galerie .galleryEditorialV3145 .gallery-small{height:25vw}
+}
+
+/* V3.14.13 */
+#galerie .lena-mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(125px,15vw,230px);gap:10px;width:100%;max-width:1440px;margin:0 auto;box-sizing:border-box}
+#galerie .lena-mosaic-tile{grid-column:span var(--span);margin:0;min-width:0;min-height:0;overflow:hidden;position:relative}
+#galerie .lena-mosaic-tile img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+@media(max-width:700px){#galerie .lena-mosaic{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(95px,32vw,200px);gap:7px;padding:0 12px}#galerie .lena-mosaic-tile{grid-column:span 3}#galerie .lena-mosaic-tile:nth-child(14){grid-column:1/-1}#galerie .lena-mosaic-tile:nth-child(n+15){grid-column:span 2}}

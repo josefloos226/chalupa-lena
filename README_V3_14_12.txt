@@ -1,0 +1,1 @@
+V3.14.12: gallery layout correction, four languages; photographs unchanged.
