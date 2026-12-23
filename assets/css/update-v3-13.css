@@ -115,8 +115,16 @@
 #galerie .galleryEditorialV3145 .gallery-small{height:25vw}
 }
 
-/* V3.14.13 */
+/* V3.14.14 */
 #galerie .lena-mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(125px,15vw,230px);gap:10px;width:100%;max-width:1440px;margin:0 auto;box-sizing:border-box}
 #galerie .lena-mosaic-tile{grid-column:span var(--span);margin:0;min-width:0;min-height:0;overflow:hidden;position:relative}
 #galerie .lena-mosaic-tile img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 @media(max-width:700px){#galerie .lena-mosaic{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(95px,32vw,200px);gap:7px;padding:0 12px}#galerie .lena-mosaic-tile{grid-column:span 3}#galerie .lena-mosaic-tile:nth-child(14){grid-column:1/-1}#galerie .lena-mosaic-tile:nth-child(n+15){grid-column:span 2}}
+
+/* V3.14.14 – full-width editorial gallery */
+#galerie{padding-left:4vw!important;padding-right:4vw!important;box-sizing:border-box;width:100%;max-width:none!important;}
+#galerie .lena-mosaic{display:flex;flex-direction:column;gap:10px;width:100%;max-width:none;margin:0;padding:0;}
+#galerie .lena-editorial-row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;height:var(--row-height);min-width:0;}
+#galerie .lena-mosaic-tile{grid-column:span var(--span);width:100%;height:100%;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;overflow:hidden;}
+#galerie .lena-mosaic-tile img{object-fit:cover;position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;background:none;}
+@media(max-width:700px){#galerie{padding-left:4vw!important;padding-right:4vw!important}#galerie .lena-mosaic{gap:7px}#galerie .lena-editorial-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:auto;gap:7px}#galerie .lena-mosaic-tile{grid-column:span 3!important;height:32vw}#galerie .lena-editorial-row:first-child .lena-mosaic-tile{grid-column:1/-1!important;height:60vw}#galerie .lena-editorial-row:nth-child(2) .lena-mosaic-tile:first-child,#galerie .lena-editorial-row:nth-child(3) .lena-mosaic-tile:first-child,#galerie .lena-editorial-row:nth-child(4) .lena-mosaic-tile:first-child{grid-column:1/-1!important;height:48vw}#galerie .lena-editorial-row:last-child .lena-mosaic-tile:first-child{grid-column:1/-1!important;height:42vw}#galerie .lena-editorial-row:last-child .lena-mosaic-tile:not(:first-child){grid-column:span 2!important;height:23vw}}
