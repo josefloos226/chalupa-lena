@@ -2,7 +2,7 @@
 'use strict';
 const lang=document.documentElement.lang.slice(0,2);
 const words=({cs:['Zvětšit fotografii','Zavřít','Předchozí fotografie','Další fotografie','Fotografie'],en:['Enlarge photo','Close','Previous photo','Next photo','Photo'],pl:['Powiększ zdjęcie','Zamknij','Poprzednie zdjęcie','Następne zdjęcie','Zdjęcie'],de:['Foto vergrößern','Schließen','Vorheriges Foto','Nächstes Foto','Foto']})[lang]||['Enlarge photo','Close','Previous photo','Next photo','Photo'];
-const groups=['#chalupa','#pokoje','#pobyt','#okoli','#galerie'].map(s=>Array.from(document.querySelectorAll(s+' img')));
+const groups=['#chalupa','#pokoje','#pobyt','#okoli','#galerie'].map(s=>Array.from(document.querySelectorAll(s+' img:not(.room-detail-image img)')));
 if(!groups.some(g=>g.length))return;
 const dialog=document.createElement('dialog');dialog.className='lena-lightbox';dialog.setAttribute('aria-label',words[4]);
 dialog.innerHTML='<button type="button" class="lb-close">×</button><button type="button" class="lb-prev">‹</button><figure><img alt=""><figcaption aria-live="polite"></figcaption></figure><button type="button" class="lb-next">›</button>';
